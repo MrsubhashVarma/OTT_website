@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lens Library | TV Shows</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="shows">
+    
+    <header class="navbar">
+        <div class="nav-left">
+            <button id="toggleBtn" class="hamburger-btn">☰</button>
+        </div> 
+        <div class="search-container">
+            <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search TV shows...">
+        </div>
+        <div style="width: 50px;"></div>
+    </header>
+
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-logo">Lens Library</div>
+        <nav class="side-nav">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="shows.html" style="color: #e50914;">TV Shows</a>
+            <a href="mylist.html">My List</a>
+        </nav>
+    </div>
+<div id="hero-container"></div>
+
+    <main id="main-content"></main>
+    <main id="main-content"></main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
